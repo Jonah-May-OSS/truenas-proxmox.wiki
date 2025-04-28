@@ -4,6 +4,6 @@ Well under the Storage.pm located at /usr/share/perl5/PVE/Storage/Storage.pm the
 
 So I am thinking that I can basically take the ZFSPlugin.pm and copy it to a TrueNAS-ZiSCSI.pm file and make all the changes needed to be just for TrueNAS. The TrueNAS.pm under the LunCmd directory would stay the same.
 
-This would accomplish a package that is just FreeNAS based and "hopefully" not have and patches to the Proxmox VE system files.
+This would accomplish a package that is just TrueNAS based and "hopefully" not have and patches to the Proxmox VE system files.
 
 More to come.
