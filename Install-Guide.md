@@ -1,4 +1,4 @@
-## Pre-requisite: Configure passwordless root login to TrueNAS on Proxmox nodes
+## Pre-Requisite: Configure passwordless root login to TrueNAS on Proxmox nodes
 You will need to configure the SSH connector for listing the ZFS Pools because this is currently being done in a Proxmox module (ZFSPoolPlugin.pm). To configure this please follow the steps at https://pve.proxmox.com/wiki/Storage:_ZFS_over_iSCSI that have to do with SSH between Proxmox VE and TrueNAS. The code segment should start out mkdir /etc/pve/priv/zfs.
 
 * Remember to follow the instructions mentioned above for the SSH keys.
