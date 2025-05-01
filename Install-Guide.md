@@ -82,8 +82,6 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
  apt remove freenas-proxmox
 ```
 
-* Install truenas-proxmox on each node
-
 * Edit the cluster storage config on a host with
 ```
  nano /etc/pve/storage.cfg
