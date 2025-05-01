@@ -1,4 +1,4 @@
 
 * Fix LBA warnings
   * Fix LBA warnings https://github.com/TheGrandWazoo/freenas-proxmox/issues/203
-* Configure Git Release Manager
+* Moving disks between storage targets seems to be limited to NIC speeds on the Proxmox host, even when both targets are the same TrueNAS box. Can we route storage traffic directly between hosts instead of using the Proxmox host between them?
