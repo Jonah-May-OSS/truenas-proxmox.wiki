@@ -11,7 +11,7 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
  ### truenas-proxmox repo - Currently follows the 3.0 branch.
 
- Select one of the following GPG Key locations based on your preference.
+ 1. Select one of the following GPG Key locations based on your preference.
 
  ```bash
  # Preferred - based on documentation. Copy and paste to bash command line:
@@ -23,12 +23,12 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
  keyring_location=/etc/apt/trusted.gpg.d/jonah-may-oss-truenas-proxmox.gpg
  ```
 
- Copy and paste to bash command line to load the GPG key to the location selected above:
+ 2. Copy and paste to bash command line to load the GPG key to the location selected above:
  ```bash
  curl -1sLf 'https://dl.cloudsmith.io/public/jonah-may-oss/truenas-proxmox/gpg.7E6C3EBFF19F8651.key' |  gpg --dearmor >> ${keyring_location}
  ```
 
- Copy and paste the following code to bash command line to create '/etc/apt/sources.list.d/jonah-may-oss-repo.list'
+ 3. Copy and paste the following code to bash command line to create '/etc/apt/sources.list.d/jonah-may-oss-repo.list'
  ```bash
  cat << EOF > /etc/apt/sources.list.d/jonah-may-oss-repo.list
  # Source: Jonah May OSS
@@ -44,7 +44,7 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 <details><summary>Option B: For beta releases</summary>
  
- Select one of the following GPG Key locations based on your preference.
+ 1. Select one of the following GPG Key locations based on your preference.
 
  ```bash
  # Preferred - based on documentation. Copy and paste to bash command line:
@@ -56,12 +56,12 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
  keyring_location=/etc/apt/trusted.gpg.d/jonah-may-oss-truenas-proxmox-testing.gpg
  ```
 
- Copy and paste to bash command line to load the GPG key to the location selected above:
+ 2. Copy and paste to bash command line to load the GPG key to the location selected above:
  ```bash
  curl -1sLf 'https://dl.cloudsmith.io/public/jonah-may-oss/truenas-proxmox-testing/gpg.02DA93FB91DEBFD9.key' |  gpg --dearmor >> ${keyring_location}
  ```
 
- Copy and paste the following code to bash command line to create '/etc/apt/sources.list.d/jonah-may-oss-repo.list'
+ 3. Copy and paste the following code to bash command line to create '/etc/apt/sources.list.d/jonah-may-oss-repo.list'
  ```bash
  cat << EOF > /etc/apt/sources.list.d/jonah-may-oss-repo.list
  # Source: Jonah May OSS
@@ -111,7 +111,7 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 ## Step 3: Install truenas-proxmox package
 
-Issue the following to install the package
+Issue the following to install the package:
  ```bash
  apt update
  apt install truenas-proxmox
@@ -126,3 +126,20 @@ Do upgrades via apt at the command line or the Proxmox Update subsystem; the pac
   ```
 
 ## Step 5: Attaching storage
+
+1. Reload the Proxmox UI
+2. Browse to Datacenter -> Storage
+3. Select Add -> ZFS over iSCSI
+
+![image](https://github.com/user-attachments/assets/408051c4-5be5-4ab0-a0b2-d56002aab282)
+
+4. Specify a name for the storage
+5. Set the IP or DNS name of the TrueNAS server under Portal
+6. Fill in the name of the storage pool under Pool
+7. Fill in the iSCSI target name under target. Ex. `iqn.2005-10.org.freenas.ctl:proxmox01`
+8. Select "TrueNAS" for iSCSI Provider.
+9. Click Add.
+
+![image](https://github.com/user-attachments/assets/52ff9845-460c-46da-bd6e-4a7ea506110b)
+
+
