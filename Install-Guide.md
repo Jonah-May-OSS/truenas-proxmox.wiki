@@ -169,9 +169,10 @@ Do upgrades via apt at the command line or the Proxmox Update subsystem; the pac
 4. Specify a name for the storage
 5. Set the IP or DNS name of the TrueNAS server under Portal
 6. Fill in the name of the storage pool under Pool
-7. Fill in the iSCSI target name under target. Ex. `iqn.2005-10.org.freenas.ctl:proxmox01`
-8. Select "TrueNAS" for iSCSI Provider.
-9. Click Add.
+7. Set the block size. Defaults to 4k but likely is 16k.
+8. Fill in the iSCSI target name under target. Ex. `iqn.2005-10.org.freenas.ctl:proxmox01`
+9. Select "TrueNAS" for iSCSI Provider.
+10. Click Add.
 
 ![image](https://github.com/user-attachments/assets/52ff9845-460c-46da-bd6e-4a7ea506110b)
 
