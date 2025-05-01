@@ -75,6 +75,39 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 </details>
 
+<details><summary>Option C: For nightly releases</summary>
+ 
+ 1. Select one of the following GPG Key locations based on your preference.
+
+ ```bash
+ # Preferred - based on documentation. Copy and paste to bash command line:
+ keyring_location=/usr/share/keyrings/jonah-may-oss-truenas-proxmox-snapshots-keyring.gpg
+ ```
+
+ ```bash
+ # Alternative - If you wish to continue with the old ways.  Copy and paste to bash command line:
+ keyring_location=/etc/apt/trusted.gpg.d/jonah-may-oss-truenas-proxmox-snapshots.gpg
+ ```
+
+ 2. Copy and paste to bash command line to load the GPG key to the location selected above:
+ ```bash
+ curl -1sLf 'https://dl.cloudsmith.io/public/jonah-may-oss/truenas-proxmox-snapshots/gpg.652A052F8CD3B4F0.key' |  gpg --dearmor >> ${keyring_location}
+ ```
+
+ 3. Copy and paste the following code to bash command line to create '/etc/apt/sources.list.d/jonah-may-oss-repo.list'
+ ```bash
+ cat << EOF > /etc/apt/sources.list.d/jonah-may-oss-repo.list
+ # Source: Jonah May OSS
+ # Site: https://cloudsmith.io
+ # Repository: Jonah May OSS / truenas-proxmox-snapshots
+ # Description: TrueNAS plugin for Proxmox VE - Snapshots
+ deb [signed-by=${keyring_location}] https://dl.cloudsmith.io/public/jonah-may-oss/truenas-proxmox-snapshots/deb/debian any-version main
+
+ EOF
+ ```
+
+</details>
+
 ## (Optional) Step 2: Migrating from freenas-proxmox
 
 1. Remove freenas-proxmox on each node
