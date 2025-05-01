@@ -6,7 +6,7 @@
    - Enable dependabot, renovate, and CodeQL scans
    - Start building out the wiki
    - Start refactoring readme file
-   - Tie beta packages to GitHub releases instead of hard-coded versions in packer yaml 
+   - Tie beta and GA packages to GitHub releases instead of hard-coded versions in packer yaml 
 
 </details>
   
