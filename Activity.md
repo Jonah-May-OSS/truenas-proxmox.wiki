@@ -7,6 +7,7 @@
    - Start building out the wiki
    - Start refactoring readme file
    - Tie beta and GA packages to GitHub releases instead of hard-coded versions in packer yaml 
+   - Fix automated GA package build and publishing to cloudsmith
 
 </details>
   
