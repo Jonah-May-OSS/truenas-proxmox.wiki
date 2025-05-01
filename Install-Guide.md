@@ -77,17 +77,17 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 ## (Optional) Step 2: Migrating from freenas-proxmox
 
-* Remove freenas-proxmox on each node
+1. Remove freenas-proxmox on each node
 ```
  apt remove freenas-proxmox
 ```
 
-* Edit the cluster storage config on a host with
+2. Edit the cluster storage config on a host with
 ```
  nano /etc/pve/storage.cfg
 ```
 
-* Find the storage entry, for example
+3. Find the storage entry, for example
 ```
  zfs: HDD01
         blocksize 16k
@@ -100,11 +100,11 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
         sparse 0
 ```
 
-* Change iscsiprovider entry from `freenas` to `truenas`
+4. Change iscsiprovider entry from `freenas` to `truenas`
 
-* Exit out of nano, saving the changes
+5. Exit out of nano, saving the changes
 
-* Restart the Proxmox services on each host
+6. Restart the Proxmox services on each host
 ```
  systemctl restart pve-cluster pvedaemon pveproxy
 ```
