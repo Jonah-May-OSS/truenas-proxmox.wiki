@@ -147,7 +147,7 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 Issue the following to install the package:
  ```bash
  apt update
- apt install libjson-maybexs-perl truenas-proxmox
+ apt install truenas-proxmox
  ```
 
 ## Step 4: Maintenance
