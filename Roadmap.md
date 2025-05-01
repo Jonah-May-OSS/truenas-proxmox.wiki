@@ -7,3 +7,4 @@
 * Fix automated builds - <i>In Progress</i>.
   * General Releases
   * Alpha/Nightly Releases
+* Configure Git Release Manager
