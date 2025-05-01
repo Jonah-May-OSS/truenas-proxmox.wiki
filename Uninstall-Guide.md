@@ -1,4 +1,4 @@
-<details><summary>If you wish not to use the package you may remove it at anytime with the following:</summary>
+If you wish not to use the package you may remove it at anytime with the following:
 
  ```
   apt [remove|purge] truenas-proxmox
