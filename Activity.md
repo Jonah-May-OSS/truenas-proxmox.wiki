@@ -9,6 +9,7 @@
    - Tie beta and GA packages to GitHub releases instead of hard-coded versions in packer yaml 
    - Fix automated GA package build and publishing to cloudsmith
    - Fix automated nightly package build/publish to cloudsmith
+   - Remove MaybeXS, replace with regular Perl JSON for decoding to use built-in Proxmox packages for smaller install footprint
 
 </details>
   
