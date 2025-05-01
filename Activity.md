@@ -5,6 +5,7 @@
    - Remove REST API custom fields for storage since it is no longer used
    - Enable dependabot, renovate, and CodeQL scans
    - Start building out the wiki
+   - Start refactoring readme file
 
 </details>
   
