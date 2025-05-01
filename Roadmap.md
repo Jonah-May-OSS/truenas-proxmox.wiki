@@ -6,13 +6,6 @@
   * Fix LBA warnings https://github.com/TheGrandWazoo/freenas-proxmox/issues/203
 * Update the documentation - <i>In Progress</i>.
   * Restructure the main README.md for better readability. 
-* Fix Max Lun Limit issue.
-  * https://github.com/TheGrandWazoo/freenas-proxmox/issues/150
 * Fix automated builds - <i>In Progress</i>.
   * General Releases
   * Alpha/Nightly Releases
-* Autoinstall the SSH keys.
-  * Tech spike to see if it is even doable.
-* Hashicorp Vault integration.
-  * Pull in secrets from a Hashicorp Vault service.  
-  * Tech spike to see if it is even doable.
