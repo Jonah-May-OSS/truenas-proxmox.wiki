@@ -111,7 +111,7 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 ## Step 3: Install truenas-proxmox package
 
- Issue the following to install the package
+Issue the following to install the package
  ```bash
  apt update
  apt install truenas-proxmox
@@ -119,8 +119,10 @@ You will need to configure the SSH connector for listing the ZFS Pools because t
 
 ## Step 4: Maintenance
 
-  Then just do your regular upgrade via apt at the command line or the Proxmox Update subsystem; the package will automatically issue all commands to patch the files.
+Do upgrades via apt at the command line or the Proxmox Update subsystem; the package will automatically issue all commands to patch the files.
   ```bash
   apt update
   apt [full|dist]-upgrade
   ```
+
+## Step 5: Attaching storage
