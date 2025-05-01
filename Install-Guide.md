@@ -1,6 +1,14 @@
-### Select at least one `Step 1.x` based on your preference. Can be combined.
+## Pre-requisite: Configure passwordless root login to TrueNAS on Proxmox nodes
+You will need to configure the SSH connector for listing the ZFS Pools because this is currently being done in a Proxmox module (ZFSPoolPlugin.pm). To configure this please follow the steps at https://pve.proxmox.com/wiki/Storage:_ZFS_over_iSCSI that have to do with SSH between Proxmox VE and TrueNAS. The code segment should start out mkdir /etc/pve/priv/zfs.
 
-<details><summary>Step 1.0: For stable releases. <b>Enabled</b> by default.</summary>
+Remember to follow the instructions mentioned above for the SSH keys.
+
+Refresh the Proxmox GUI in your browser to load the new Javascript code.
+
+## Step 1: Add package repository
+### Select at least one option based on your preference. Can be combined.
+
+<details><summary>Option A: For stable releases <b>(Recommended)</b></summary>
 
  ### truenas-proxmox repo - Currently follows the 3.0 branch.
 
@@ -35,9 +43,7 @@
 
 </details>
 
-<details><summary>Step 1.1: For beta releases. <i>Disabled</i> by default.</summary>
-
- ### truenas-proxmox-testing repo - Follows the master branch and you wish to test before a stable release (beta).
+<details><summary>Option B: For beta releases</summary>
  
  Select one of the following GPG Key locations based on your preference.
 
@@ -70,19 +76,7 @@
 
 </details>
 
-<details><summary>Step 2.0: Next step after completing any combination of the 1.x steps</summary>
-
- ### Update apt
-
- Then issue the following to install the package
- ```bash
- apt update
- apt install truenas-proxmox
- ```
-
- </details>
-
- <details><summary>Step 3.0: Migrating from freenas-proxmox</summary>
+## (Optional) Step 2: Migrating from freenas-proxmox
 
 * Remove freenas-proxmox on each node
 ```
@@ -118,14 +112,18 @@
  systemctl restart pve-cluster pvedaemon pveproxy
 ```
 
-</details>
+## Step 3: Install truenas-proxmox package
 
-<details><summary>Step 4.0: Maintenance</summary>
+ Issue the following to install the package
+ ```bash
+ apt update
+ apt install truenas-proxmox
+ ```
+
+## Step 4: Maintenance
 
   Then just do your regular upgrade via apt at the command line or the Proxmox Update subsystem; the package will automatically issue all commands to patch the files.
   ```bash
   apt update
   apt [full|dist]-upgrade
   ```
-
-</details>
