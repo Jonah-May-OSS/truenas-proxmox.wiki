@@ -82,7 +82,45 @@
 
  </details>
 
- <details><summary>Step 3.0: Maintenance.</summary>
+ <details><summary>Step 3.0: Migrating from freenas-proxmox</summary>
+
+* Remove freenas-proxmox on each node
+```
+ apt remove freenas-proxmox
+```
+
+* Install truenas-proxmox on each node
+
+* Edit the cluster storage config on a host with
+```
+ nano /etc/pve/storage.cfg
+```
+
+* Find the storage entry, for example
+```
+ zfs: HDD01
+        blocksize 16k
+        iscsiprovider freenas
+        pool HDD01
+        portal 192.168.5.21
+        target iqn.2005-10.org.freenas.ctl:proxmox01
+        content images
+        nowritecache 0
+        sparse 0
+```
+
+* Change iscsiprovider entry from `freenas` to `truenas`
+
+* Exit out of nano, saving the changes
+
+* Restart the Proxmox services on each host
+```
+ systemctl restart pve-cluster pvedaemon pveproxy
+```
+
+</details>
+
+<details><summary>Step 4.0: Maintenance</summary>
 
   Then just do your regular upgrade via apt at the command line or the Proxmox Update subsystem; the package will automatically issue all commands to patch the files.
   ```bash
@@ -90,4 +128,4 @@
   apt [full|dist]-upgrade
   ```
 
- </details>
+</details>
