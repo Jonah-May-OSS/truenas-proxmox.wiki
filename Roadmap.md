@@ -1,5 +1,5 @@
 
-* Tie nightly/testing/GA packages to GitHub releases instead of hard-coded versions in packer yaml
+* Tie nightly/testing/GA packages to GitHub releases instead of hard-coded versions in packer yaml - <i>In Progress</i>.
   * Update static references in the packer YAML
   * Update static references in the control files
 * Fix LBA warnings
