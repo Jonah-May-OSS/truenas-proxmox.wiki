@@ -4,8 +4,6 @@
   * Update static references in the control files
 * Fix LBA warnings
   * Fix LBA warnings https://github.com/TheGrandWazoo/freenas-proxmox/issues/203
-* Update the documentation - <i>In Progress</i>.
-  * Restructure the main README.md for better readability. 
 * Fix automated builds - <i>In Progress</i>.
   * General Releases
   * Alpha/Nightly Releases
