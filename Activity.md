@@ -1,10 +1,10 @@
 <details><summary>2025-05-01</summary>
 
-   - Documented migrating from freenas-proxmox to truenas-proxmox
-   - Applies ZFSPlugin.pm and UI tweaks via sed instead of patch files so they can be universal for versions
-   - Removed REST API custom fields for storage since it is no longer used
-   - Enabled dependabot, renovate, and CodeQL scans
-   - Started building out the wiki
+   - Document migrating from freenas-proxmox to truenas-proxmox
+   - Apply ZFSPlugin.pm and UI tweaks via sed instead of patch files so they can be universal for versions
+   - Remove REST API custom fields for storage since it is no longer used
+   - Enable dependabot, renovate, and CodeQL scans
+   - Start building out the wiki
 
 </details>
   
